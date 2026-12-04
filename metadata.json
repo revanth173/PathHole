@@ -1,0 +1,6 @@
+{
+  "name": "ROADCARE",
+  "description": "Smart Pothole Reporting and Road Repair Management System connecting citizens, Panchayat authorities, contractors, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
